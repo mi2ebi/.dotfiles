@@ -28,15 +28,3 @@ style = "bold yellow"
 [status]
 disabled = false
 format = "[$signal_name:$int]($style) "
-
-[erlang]
-symbol = "ⓔ "
-
-[nodejs]
-symbol = "⬢ "
-
-[pulumi]
-symbol = "🧊 "
-
-[typst]
-symbol = "t "

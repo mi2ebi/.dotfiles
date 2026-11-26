@@ -12,6 +12,7 @@ IndentCaseLabels: true
 AlignAfterOpenBracket: false
 AlignOperands: AlignAfterOperator
 PointerAlignment: Right
+QualifierAlignment: Right
 
 # brackets
 BreakBeforeBraces: Attach
@@ -31,13 +32,11 @@ BreakBeforeCloseBracketSwitch: true
 # operators 
 BreakBeforeBinaryOperators: All
 BreakBeforeTernaryOperators: true
-BreakBinaryOperations: RespectPrecedence
-# for clang-format 23:
-# BreakBinaryOperations:
-#   Default: RespectPrecedence
-#   PerOperator:
-#     - Operators: ["<<", ">>"]
-#       Style: Never
+BreakBinaryOperations:
+  Default: RespectPrecedence
+  PerOperator:
+    - Operators: ["<<", ">>"]
+      Style: Never
 
 # constructors
 BreakConstructorInitializers: AfterColon

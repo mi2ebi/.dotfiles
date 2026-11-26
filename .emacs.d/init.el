@@ -130,6 +130,8 @@
 (global-set-key (kbd "M-\\")   #'cycle-spacing)
 (global-set-key (kbd "M-j")    #'join-line)
 
+(setq sentence-end-double-space nil)
+
 (use-package surround
   :bind-keymap ("M-'" . surround-keymap))
 
