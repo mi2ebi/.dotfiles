@@ -1,3 +1,6 @@
+[unstable]
+rustc-unicode = true
+
 [alias]
 nitpick = """clippy --workspace --all-targets --
 
@@ -11,6 +14,7 @@ nitpick = """clippy --workspace --all-targets --
   -W clippy::allow_attributes_without_reason
   -W clippy::create_dir
   -W clippy::decimal_literal_representation
+  -W clippy::deprecated_attributes_without_note
   -W clippy::deref_by_slicing
   -W clippy::doc_paragraphs_missing_punctuation
   -W clippy::filetype_is_file
@@ -25,6 +29,7 @@ nitpick = """clippy --workspace --all-targets --
   -W clippy::missing_assert_message
   -W clippy::missing_asserts_for_indexing
   -W clippy::multiple_inherent_impl
+  -W clippy::must_use_without_reason
   -W clippy::needless_raw_strings
   -W clippy::panic_in_result_fn
   -W clippy::precedence_bits
@@ -54,6 +59,7 @@ xnitpick = """clippy --workspace --message-format=json --all-targets --
   -W clippy::allow_attributes_without_reason
   -W clippy::create_dir
   -W clippy::decimal_literal_representation
+  -W clippy::deprecated_attributes_without_note
   -W clippy::deref_by_slicing
   -W clippy::doc_paragraphs_missing_punctuation
   -W clippy::filetype_is_file
@@ -68,6 +74,7 @@ xnitpick = """clippy --workspace --message-format=json --all-targets --
   -W clippy::missing_assert_message
   -W clippy::missing_asserts_for_indexing
   -W clippy::multiple_inherent_impl
+  -W clippyy::must_use_without_reason
   -W clippy::needless_raw_strings
   -W clippy::panic_in_result_fn
   -W clippy::precedence_bits

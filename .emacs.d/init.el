@@ -25,15 +25,20 @@
  standard-indent 2
  backup-directory-alist '(("." . "~/.emacs.d/backups"))
  auto-save-default nil
- select-active-regions nil)
+ select-active-regions nil
+ trusted-content '("~/"))
 
 (setq inhibit-startup-screen t)
+(setq initial-major-mode 'text-mode)
+(setq initial-scratch-message nil)
 (global-auto-revert-mode 1)
 (delete-selection-mode 1)
 (show-paren-mode 1)
 (electric-pair-mode 1)
 (column-number-mode 1)
 (global-display-line-numbers-mode 0)
+
+(add-to-list 'warning-suppress-types '(files missing-lexbind-cookie))
 
 ;; use utf-8 for everything
 (set-language-environment "UTF-8")
@@ -58,7 +63,7 @@
 
 (set-face-attribute 'default nil :family "iosevie" :height 120)
 (set-face-attribute 'fixed-pitch nil :family "iosevie")
-(set-face-attribute 'variable-pitch nil :family "Lato" :height 130)
+(set-face-attribute 'variable-pitch nil :family "iosevie prop" :height 130)
 (setq use-default-font-for-symbols nil)
 
 (use-package modus-themes
@@ -205,7 +210,9 @@
 (setq project-vc-extra-root-markers '("Cargo.toml"))
 
 (use-package flymake
-  :bind ("<left-fringe> <mouse-3>" . flymake-show-project-diagnostics))
+  :bind (("C-<mouse-8>" . flymake-goto-prev-error)
+         ("C-<mouse-9>" . flymake-goto-next-error)
+         ("<left-fringe> <mouse-3>" . flymake-show-project-diagnostics)))
 
 (require 'treesit)
 (add-to-list 'auto-mode-alist '("\\.c\\'" . c-ts-mode))
