@@ -1,12 +1,1 @@
 /*
-!.cabal
-!.cargo
-!.config
-.config/kanata/target
-!.emacs.d
-
-!.clang-format
-!.gitconfig
-!.gitignore
-!readme.md
-!stylua.toml

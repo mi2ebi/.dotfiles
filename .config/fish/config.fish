@@ -1,16 +1,14 @@
 if status is-interactive
-    fish_config theme choose haru
+    # fish_config theme choose haru
 end
 
 set -q GHCUP_INSTALL_BASE_PREFIX[1]; or set GHCUP_INSTALL_BASE_PREFIX $HOME ; set -gx PATH $HOME/.cabal/bin /home/evie/.ghcup/bin $PATH # ghcup-env
 
-set -gx EDITOR emacs
+set -gx EDITOR zed
 
+eval (/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 starship init fish | source
-
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 /home/evie/.rakubrew/bin/rakubrew init Fish | source
-
 pyenv init - fish | source
 
 abbr -a g++++ "clang++ -Weverything -Wno-c++98-compat -Wno-c++98-compat-pedantic"

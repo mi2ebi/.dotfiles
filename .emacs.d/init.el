@@ -56,7 +56,6 @@
 (require 'haru)
 (require 'pacifism)
 (require 'toaq)
-(require 'unicode)
 (require 'utils) 
 
 ;;; appearance

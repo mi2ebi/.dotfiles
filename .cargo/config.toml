@@ -2,7 +2,7 @@
 rustc-unicode = true
 
 [alias]
-nitpick = """clippy --workspace --all-targets --
+nitpick = """clippy --workspace --all-targets --all-features --
 
   -W clippy::pedantic
   -A clippy::must_use_candidate
@@ -45,10 +45,10 @@ nitpick = """clippy --workspace --all-targets --
   -W clippy::unseparated_literal_suffix
   -W clippy::unused_trait_names
   -W clippy::verbose_file_reads
-  
+
 """
-xnitpick = """clippy --workspace --message-format=json --all-targets --
-  
+xnitpick = """clippy --workspace --message-format=json --all-targets --all-features --
+
   -W clippy::pedantic
   -A clippy::must_use_candidate
   -A clippy::too_many_lines
@@ -74,7 +74,7 @@ xnitpick = """clippy --workspace --message-format=json --all-targets --
   -W clippy::missing_assert_message
   -W clippy::missing_asserts_for_indexing
   -W clippy::multiple_inherent_impl
-  -W clippyy::must_use_without_reason
+  -W clippy::must_use_without_reason
   -W clippy::needless_raw_strings
   -W clippy::panic_in_result_fn
   -W clippy::precedence_bits
@@ -90,5 +90,5 @@ xnitpick = """clippy --workspace --message-format=json --all-targets --
   -W clippy::unseparated_literal_suffix
   -W clippy::unused_trait_names
   -W clippy::verbose_file_reads
-  
+
 """

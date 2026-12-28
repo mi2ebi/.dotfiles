@@ -9,7 +9,7 @@ ContinuationIndentWidth: 2
 IndentCaseLabels: true
 
 # alignment/spacing
-AlignAfterOpenBracket: false
+AlignAfterOpenBracket: BlockIndent
 AlignOperands: AlignAfterOperator
 PointerAlignment: Right
 QualifierAlignment: Right
@@ -29,7 +29,7 @@ BreakBeforeCloseBracketIf: true
 BreakBeforeCloseBracketLoop: true
 BreakBeforeCloseBracketSwitch: true
 
-# operators 
+# operators
 BreakBeforeBinaryOperators: All
 BreakBeforeTernaryOperators: true
 BreakBinaryOperations:
